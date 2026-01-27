@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoMarket - Recycle & Reuse</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">♻️ EcoMarket</div>
+        <div class="nav-links">
+            <button onclick="router('home')">Browse Items</button>
+            <button onclick="router('sell')">Sell Item</button>
+            <button id="authBtn" onclick="handleAuth()">Login with Google</button>
+        </div>
+    </nav>
+
+    <main id="app">
+        <div class="loader">Loading Marketplace...</div>
+    </main>
+
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
+    
+    <script src="app.js"></script>
+</body>
+</html>
